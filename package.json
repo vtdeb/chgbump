@@ -1,0 +1,15 @@
+{
+  "name": "chgbump",
+  "version": "0.1.0",
+  "description": "Bump a changelog section from conventional commit JSONL records.",
+  "type": "module",
+  "bin": {
+    "chgbump": "./src/chgbump.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/commits.ts && node --experimental-strip-types --check src/chgbump.ts",
+    "test": "node --experimental-strip-types --test tests/chgbump.test.ts"
+  },
+  "author": "vtdeb",
+  "license": "MIT"
+}
